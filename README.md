@@ -34,7 +34,7 @@
 <table>
   <tr>
     <td><a href="https://github.com/tr-timon/PRPS-Alumni"><img src="./assets/card-1.svg" width="270" alt="PRPS-Alumni" /></a></td>
-    <td><img src="./assets/card-2.svg" width="270" alt="slot 02" /></td>
+    <td><a href="https://github.com/rajib-mte/real-time-vehicle-accident-detection-private"><img src="./assets/card-2.svg" width="270" alt="Real Time Accident Detection System" /></a></td>
     <td><img src="./assets/card-3.svg" width="270" alt="slot 03" /></td>
   </tr>
 </table>
