@@ -42,7 +42,7 @@
     <td align="center">
       <a href="https://github.com/rajib-mte/real-time-vehicle-accident-detection-private"><img src="./assets/card-2.svg" width="270" alt="Real Time Accident Detection System" /></a>
       <br/>
-      <a href="https://github.com/rajib-mte/real-time-vehicle-accident-detection-private"><img src="https://img.shields.io/badge/REPO-%E2%86%97-1a1d1a?style=flat-square&labelColor=0b0d0c&logo=github&logoColor=ff5a1f" alt="repo" /></a>
+      <a href="https://github.com/rajib-mte/"><img src="https://img.shields.io/badge/REPO-%E2%86%97-1a1d1a?style=flat-square&labelColor=0b0d0c&logo=github&logoColor=ff5a1f" alt="repo" /></a>
     </td>
     <td align="center">
       <a href="https://nyxora-sync.tech"><img src="./assets/card-3.svg" width="270" alt="Nyxora-Sync" /></a>
