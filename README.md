@@ -46,9 +46,8 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=tr-timon&show_icons=true&hide_border=false&border_color=2A2D29&border_radius=14&bg_color=0B0D0C&title_color=FF5A1F&text_color=C9C6BD&icon_color=FF5A1F&ring_color=FF5A1F&text_bold=false&include_all_commits=true" alt="stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tr-timon&layout=compact&hide_border=false&border_color=2A2D29&border_radius=14&bg_color=0B0D0C&title_color=FF5A1F&text_color=C9C6BD" alt="top languages" />
-
+<img height="165" src="./profile-summary-card-output/github_dark/3-stats.svg" alt="stats" />
+<img height="165" src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="top languages" />
 <img src="https://streak-stats.demolab.com/?user=tr-timon&background=0B0D0C&border=2A2D29&stroke=2A2D29&ring=FF5A1F&fire=FF5A1F&currStreakNum=ECEAE4&currStreakLabel=FF5A1F&sideNums=ECEAE4&sideLabels=8A8F86&dates=5D625A&card_width=495&border_radius=14" alt="streak" />
 
 <img src="https://raw.githubusercontent.com/tr-timon/tr-timon/output/snake.svg" width="100%" alt="contribution snake" />
