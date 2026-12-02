@@ -35,7 +35,11 @@
   <tr>
     <td><a href="https://github.com/tr-timon/PRPS-Alumni"><img src="./assets/card-1.svg" width="270" alt="PRPS-Alumni" /></a></td>
     <td><a href="https://github.com/rajib-mte/real-time-vehicle-accident-detection-private"><img src="./assets/card-2.svg" width="270" alt="Real Time Accident Detection System" /></a></td>
-    <td><img src="./assets/card-3.svg" width="270" alt="slot 03" /></td>
+   <td align="center">
+  <a href="https://nyxora-sync.tech"><img src="./assets/card-3.svg" width="270" alt="Nyxora-Sync" /></a>
+  <br/>
+  <sub><a href="https://nyxora-sync.tech">LIVE ↗</a> &nbsp;·&nbsp; <a href="https://github.com/Nyxora-Sync/nyxora">REPO ↗</a></sub>
+</td>
   </tr>
 </table>
 </div>
